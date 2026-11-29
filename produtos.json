@@ -172,6 +172,17 @@
     "natal": true
   },
   {
+    "id": 25,
+    "nome": "Árvore de Natal de Ursinho",
+    "descricao": "Árvore de Natal feita à mão em chenille, com um ursinho espiando entre os galhos, gorro de Papai Noel, cachecol vermelho e branco e pompons. Enfeita a mesa da ceia ou um cantinho da casa.",
+    "preco": 36.0,
+    "foto": "img/produtos/arvore-de-natal-de-ursinho.jpg",
+    "variacoes": {},
+    "destaque": false,
+    "novo": true,
+    "natal": true
+  },
+  {
     "id": 19,
     "nome": "Mini Guirlanda",
     "descricao": "Mini guirlanda de chenille em duas cores, feita à mão, com laço de cetim e alça para pendurar na árvore de Natal. Valor por unidade.",
